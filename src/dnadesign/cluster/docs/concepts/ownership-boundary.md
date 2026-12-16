@@ -1,7 +1,7 @@
-## Cluster ownership boundary
+## Cluster responsibilities
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-28
+**Last verified:** 2026-12-16
 
 Use this page when you need the package-role decision before choosing a downstream route.
 
@@ -40,4 +40,4 @@ Use this page when you need the package-role decision before choosing a downstre
 - [cluster docs by workflow](../README.md)
 - [exploratory clustering workflow](../workflows/exploratory-clustering.md)
 - [cluster CLI contracts](../reference/cli-contracts.md)
-- [cluster semantic surface](semantic-surface.md)
+- [Cluster concepts and terminology](semantic-surface.md)

@@ -1,7 +1,7 @@
 ## Cluster CLI contracts
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-28
+**Last verified:** 2026-12-16
 
 This page collects the stable command, layout, and data-shape contracts for `cluster`.
 
@@ -132,4 +132,4 @@ The CLI resolves the OPAL slice and records which parquet parts were used.
 
 - Return to [exploratory clustering workflow](../workflows/exploratory-clustering.md) for runnable sequences.
 - Use [cluster verification contract](verification.md) when you need the deterministic package-local verification loop.
-- Return to [cluster ownership boundary](../concepts/ownership-boundary.md) when you need to decide between `cluster`, upstream feature generation, and OPAL.
+- Return to [Cluster responsibilities](../concepts/ownership-boundary.md) when you need to decide between `cluster`, upstream feature generation, and OPAL.

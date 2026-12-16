@@ -11,7 +11,7 @@
 **Status-kind:** cluster-run-index
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-28
+**Last verified:** 2026-12-16
 
 Use this workflow when one feature column or exported matrix already exists and the next task is exploratory clustering, UMAP visualization, or unsupervised summaries.
 
@@ -153,5 +153,5 @@ If another Python tool needs to run the same flow in-process, use the public hel
 
 - [cluster docs index by workflow](../README.md)
 - [cluster CLI contracts](../reference/cli-contracts.md)
-- [cluster ownership boundary](../concepts/ownership-boundary.md)
+- [Cluster responsibilities](../concepts/ownership-boundary.md)
 - [promoter characterization feature matrix](../../../seqledger/docs/operations/promoter/characterization-feature-matrix.md)

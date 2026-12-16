@@ -9,5 +9,5 @@ Cluster is the exploratory downstream surface for feature tables. It provides cl
 - [Exploratory clustering workflow](docs/workflows/exploratory-clustering.md): first runnable `fit -> umap -> analyze` path once one feature column or exported matrix exists.
 - [Cluster CLI contracts](docs/reference/cli-contracts.md): commands, workspace or preset layout, results policy, and OPAL join contract.
 - [Cluster verification contract](docs/reference/verification.md): deterministic preflight/run/verify path for package changes.
-- [Cluster semantic surface](docs/concepts/semantic-surface.md): package nouns, runtime boundaries, and public API surface.
+- [Cluster concepts and terminology](docs/concepts/semantic-surface.md): terminology, runtime boundaries, and the public API.
 - [Repository docs index](../../../docs/README.md): repo-wide docs index for upstream and downstream cross-tool workflows.

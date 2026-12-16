@@ -1,7 +1,7 @@
 ## Cluster verification contract
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-06-17
+**Last verified:** 2026-12-16
 
 Use this page when you are changing `cluster` code, docs, or checked-in workspaces/presets and want the smallest deterministic verification path.
 
@@ -225,5 +225,5 @@ uv run python -m py_compile \
 ### Related docs
 
 - [cluster CLI contracts](cli-contracts.md)
-- [cluster semantic surface](../concepts/semantic-surface.md)
+- [Cluster concepts and terminology](../concepts/semantic-surface.md)
 - [exploratory clustering workflow](../workflows/exploratory-clustering.md)

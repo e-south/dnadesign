@@ -1,7 +1,7 @@
 ## Notify documentation index
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-29
+**Last verified:** 2026-12-16
 
 Use this page for Notify command contracts and maintainer docs. If you need to set up, run, or recover a watcher, start with [Notify SeqLedger events runbook](../../../../docs/notify/seqledger-events.md).
 
@@ -43,7 +43,7 @@ Use this page for Notify command contracts and maintainer docs. If you need to s
 - [BU SCC batch + notify runbook](../../../../docs/bu-scc/runbooks/batch-notify.md): shared scheduler-oriented workflow.
 
 #### Extend and debug internals
-- [Maintainer architecture map](dev/architecture.md): module boundaries and extension seams.
+- [Maintainer architecture map](dev/architecture.md): module boundaries and extension points.
 - [Runtime evidence pointers](reference/command-contracts.md#runtime-evidence-pointers): code locations that enforce runtime contracts.
 
 ### Documentation by type
