@@ -10,7 +10,7 @@ scientific interpretation.
 - [Thread docs index](docs/README.md): current public surfaces and boundaries.
 - [Repository docs index](../../../docs/README.md): repo-wide workflow routing.
 
-## Choose a surface
+## Package interfaces
 
 | Need | Public package |
 | --- | --- |

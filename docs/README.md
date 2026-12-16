@@ -2,13 +2,10 @@
 doc_id: documentation-index
 surface: docs-router
 owner: dnadesign-maintainers
-last_verified: 2026-10-29
+last_verified: 2026-12-16
 ---
 
 ## Documentation Index
-
-**Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-29
 
 Find the next task, command, or reference doc from the routes below.
 
@@ -146,12 +143,12 @@ files produced by other tools; their guides describe the required inputs.
 ### Maintainer references
 
 - [Developer docs](dev/README.md): CI/testing contracts and maintainer operations.
-- [Repo change gate](repo-change-gate.md): tactical validation route for local code, docs, and study changes.
-- [Repo maintenance](repo-maintenance.md): compact route map for broad maintainer work.
+- [Repo change gate](repo-change-gate.md): validation checks for local code, documentation, and study changes.
+- [Repo maintenance](repo-maintenance.md): repository maintenance guide.
 - [Execution plans index](exec-plans/README.md): active and completed execution-plan records.
 - [External study workspaces](integrations/study-workspaces.md): public contracts for private study packages.
-- [External storage objects](integrations/storage-objects.md): fail-fast
-  envelopes for private workspaces, stores, and caches outside Git checkouts.
+- [External storage objects](integrations/storage-objects.md): requirements for private
+  workspaces, stores, and caches outside Git checkouts.
 - [Templates index](templates/README.md): reusable templates for runbooks, plans, and records.
-- [Architecture decisions index](architecture/decisions/README.md): ADR catalog and decision history.
+- [Architecture decisions index](architecture/decisions/README.md): architecture decisions.
 - [Quality docs index](quality/README.md): quality gates, audits, and measurement references.

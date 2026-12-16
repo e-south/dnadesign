@@ -1,7 +1,7 @@
 ## Notify Operations
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-29
+**Last verified:** 2026-12-16
 
 `notify` sends webhook notifications from SeqLedger `.events.log` streams.
 Start here for setup, watching, and recovery. Use [Notify SeqLedger events operator manual](seqledger-events.md) when you want the full ordered procedure.
@@ -30,7 +30,7 @@ If you already have a workspace and a webhook secret file, jump to [Quick path](
 | Send one-off status messages | [notify send contract](../../src/dnadesign/notify/docs/reference/command-contracts.md#notify-send) | `notify send --status <status> --tool <tool> --run-id <id> --provider <provider> ...` | `notify send --dry-run ...` |
 | Recover failed deliveries | [Recover flow](seqledger-events.md#recover-flow) | `notify spool drain --profile <profile.json>` | `notify spool drain --profile <profile.json> --fail-fast` |
 | Run scheduler-managed Notify workflows | [BU SCC Batch + Notify runbook](../bu-scc/runbooks/batch-notify.md) | follow scheduler runbook command chain | `notify profile doctor --profile <profile.json>` |
-| Inspect internals and extension seams | [Notify package docs index](../../src/dnadesign/notify/docs/README.md) | read the maintainer architecture map | [Maintainer architecture map](../../src/dnadesign/notify/docs/dev/architecture.md) |
+| Inspect internals and extension points | [Notify package docs index](../../src/dnadesign/notify/docs/README.md) | read the maintainer architecture map | [Maintainer architecture map](../../src/dnadesign/notify/docs/dev/architecture.md) |
 
 ### Quick path
 

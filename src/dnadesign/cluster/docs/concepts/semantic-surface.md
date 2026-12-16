@@ -1,9 +1,9 @@
-## Cluster semantic surface
+## Cluster concepts and terminology
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-28
+**Last verified:** 2026-12-16
 
-Use this page when you need the package nouns and boundaries before changing code or contracts.
+Review the terminology and component boundaries before changing code or contracts.
 
 ### Core nouns
 
@@ -47,7 +47,7 @@ Use this page when you need the package nouns and boundaries before changing cod
 
 ### Related docs
 
-- [cluster ownership boundary](ownership-boundary.md)
+- [Cluster responsibilities](ownership-boundary.md)
 - [cluster CLI contracts](../reference/cli-contracts.md)
 - [cluster verification contract](../reference/verification.md)
 - [exploratory clustering workflow](../workflows/exploratory-clustering.md)

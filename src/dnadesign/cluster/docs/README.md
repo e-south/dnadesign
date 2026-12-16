@@ -1,7 +1,7 @@
 ## Cluster docs
 
 **Owner:** dnadesign-maintainers
-**Last verified:** 2026-10-28
+**Last verified:** 2026-12-16
 
 Cluster is where you explore one feature column or exported matrix before committing to a supervised downstream branch. Use this page to choose the next workflow, reference page, or handoff back to SeqLedger, infer, or OPAL.
 
@@ -11,7 +11,7 @@ Cluster is where you explore one feature column or exported matrix before commit
 2. If you already have that feature column or matrix and want the first runnable path, open [exploratory clustering workflow](workflows/exploratory-clustering.md).
 3. If you need flag, workspace, preset, OPAL-join, or results semantics before running, open [Cluster CLI contracts](reference/cli-contracts.md).
 4. If you need the public in-process automation boundary, open [`dnadesign.cluster.api`](../api.py).
-5. If you need the downstream ownership split versus SeqLedger, infer, and OPAL, open [Cluster ownership boundary](concepts/ownership-boundary.md) and [Cluster semantic surface](concepts/semantic-surface.md).
+5. For the division of responsibilities among Cluster, SeqLedger, Infer, and OPAL, see [Cluster responsibilities](concepts/ownership-boundary.md) and [Cluster concepts and terminology](concepts/semantic-surface.md).
 6. If you are changing Cluster itself, open [Cluster verification contract](reference/verification.md).
 
 ### Route map
@@ -19,8 +19,8 @@ Cluster is where you explore one feature column or exported matrix before commit
 - [Exploratory clustering workflow](workflows/exploratory-clustering.md): first `fit -> umap -> analyze` path over one chosen feature column or exported matrix.
 - [Cluster CLI contracts](reference/cli-contracts.md): command, layout, OPAL-join, and troubleshooting contracts.
 - [Cluster verification contract](reference/verification.md): deterministic package-local preflight/run/verify loop.
-- [Cluster ownership boundary](concepts/ownership-boundary.md): ownership split versus SeqLedger, infer, and OPAL.
-- [Cluster semantic surface](concepts/semantic-surface.md): package nouns and public runtime boundary rules.
+- [Cluster responsibilities](concepts/ownership-boundary.md): division of responsibilities among Cluster, SeqLedger, Infer, and OPAL.
+- [Cluster concepts and terminology](concepts/semantic-surface.md): terminology and public runtime boundaries.
 
 ### Adjacent handoffs
 

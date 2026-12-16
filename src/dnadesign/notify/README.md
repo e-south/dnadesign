@@ -8,7 +8,7 @@ Notify watches SeqLedger events and sends webhook notifications for local worksp
 - [Notify SeqLedger events runbook](../../../docs/notify/seqledger-events.md): main setup, watch, recovery, and explicit `--events` guide.
 - [Notify operations route](../../../docs/notify/README.md): repository-level docs for watcher workflows and cross-tool handoffs.
 - [Reference index](docs/reference/README.md): strict command, profile, and boundary contracts.
-- [Maintainer architecture map](docs/dev/architecture.md): package module map and extension seams.
+- [Maintainer architecture map](docs/dev/architecture.md): package modules and extension points.
 - [Repository docs index](../../../docs/README.md): repo-wide docs index for cross-tool workflows.
 
 ## Python integration
