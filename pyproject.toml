@@ -30,36 +30,40 @@ ops        = "dnadesign._entrypoints:ops"
 dnadesign-storage = "dnadesign.contracts.storage_objects.cli:main"
 
 [project.optional-dependencies]
+# Typer 0.26 vendors Click. Keep the external Click exception and option types
+# used by the CLIs until those integrations migrate together.
+# ArviZ 1 removes from_dict(posterior=...). Matplotlib 3.11 changes the
+# renderer API and the byte-stable SVG output checked by the figure gates.
 seqledger = [
   "biopython>=1.87", "duckdb>=1.5.5,<2", "pandas", "pyarrow>=23.0.1",
-  "pydantic>=2.12.5,<3", "pyyaml", "rich", "typer", "psutil>=7.2.1",
+  "pydantic>=2.12.5,<3", "pyyaml", "rich", "typer>=0.21.1,<0.26", "psutil>=7.2.1",
 ]
 infer = ["dnadesign-tools[seqledger]", "tqdm"]
-ops = ["pydantic>=2.12.5,<3", "pyyaml", "typer", "pyarrow>=23.0.1", "click>=8.3.3"]
-notify = ["typer", "click>=8.3.3", "keyring>=25.6.0", "certifi>=2026.10.19"]
-folding = ["pydantic>=2.12.5,<3", "pyyaml", "typer", "psutil>=7.2.1", "viennarna>=2.7.2"]
+ops = ["pydantic>=2.12.5,<3", "pyyaml", "typer>=0.21.1,<0.26", "pyarrow>=23.0.1", "click>=8.3.3"]
+notify = ["typer>=0.21.1,<0.26", "click>=8.3.3", "keyring>=25.6.0", "certifi>=2026.10.19"]
+folding = ["pydantic>=2.12.5,<3", "pyyaml", "typer>=0.21.1,<0.26", "psutil>=7.2.1", "viennarna>=2.7.2"]
 construct = ["dnadesign-tools[seqledger,folding]", "vl-convert-python>=1.9.0"]
-baserender = ["pydantic>=2.12.5,<3", "pyyaml", "typer", "pyarrow>=23.0.1", "matplotlib", "pillow>=13.0.0", "psutil>=7.2.1"]
-junction = ["pydantic>=2.12.5,<3", "pyyaml", "typer", "matplotlib", "psutil>=7.2.1"]
+baserender = ["pydantic>=2.12.5,<3", "pyyaml", "typer>=0.21.1,<0.26", "pyarrow>=23.0.1", "matplotlib<3.11", "pillow>=13.0.0", "psutil>=7.2.1"]
+junction = ["pydantic>=2.12.5,<3", "pyyaml", "typer>=0.21.1,<0.26", "matplotlib<3.11", "psutil>=7.2.1"]
 cluster = [
   "dnadesign-tools[seqledger]", "scanpy==1.10.3", "igraph", "leidenalg",
-  "scikit-learn>=1.8,<2", "scipy>=1.17.0", "seaborn", "matplotlib",
+  "scikit-learn>=1.8,<2", "scipy>=1.17.0", "seaborn", "matplotlib<3.11",
   "umap-learn>=0.5.11", "python-levenshtein", "click>=8.3.3",
 ]
 latentdna = [
   "dnadesign-tools[seqledger]", "anndata", "igraph", "leidenalg", "pynndescent",
-  "scipy>=1.17.0", "scikit-learn>=1.8,<2", "matplotlib", "umap-learn>=0.5.11",
+  "scipy>=1.17.0", "scikit-learn>=1.8,<2", "matplotlib<3.11", "umap-learn>=0.5.11",
 ]
 latentdna-notebook = ["dnadesign-tools[latentdna]", "marimo>=0.23.16"]
 cruncher = [
   "dnadesign-tools[baserender]", "biopython>=1.87", "python-levenshtein",
-  "arviz>=0.23.0", "certifi>=2026.10.19", "click>=8.3.3", "logomaker",
+  "arviz>=0.23.0,<1", "certifi>=2026.10.19", "click>=8.3.3", "logomaker",
   "numba", "pandas", "pysam>=0.23.3", "rich", "tqdm",
 ]
 cruncher-notebook = ["dnadesign-tools[cruncher]", "marimo>=0.23.16"]
 permuter = [
-  "pandas", "pyarrow>=23.0.1", "pydantic>=2.12.5,<3", "pyyaml", "rich", "typer",
-  "matplotlib", "seaborn", "psutil>=7.2.1",
+  "pandas", "pyarrow>=23.0.1", "pydantic>=2.12.5,<3", "pyyaml", "rich", "typer>=0.21.1,<0.26",
+  "matplotlib<3.11", "seaborn", "psutil>=7.2.1",
 ]
 opal = [
   "pandas",
@@ -71,9 +75,9 @@ opal = [
   "pydantic>=2.12.5,<3",
   "pyyaml",
   "rich",
-  "typer",
+  "typer>=0.21.1,<0.26",
   "typing-extensions",
-  "matplotlib",
+  "matplotlib<3.11",
   "openpyxl",
 ]
 opal-notebook = [
@@ -377,6 +381,11 @@ environments = [
   "sys_platform == 'linux' and platform_machine == 'x86_64'",
 ]
 constraint-dependencies = [
+  # The checked-in reference SVGs contain the exact renderer version.
+  "matplotlib==3.10.8",
+  # Arrow 26 changes fixed-size-list null diagnostics. Keep the tested error
+  # contract until OPAL supports both reader behaviors.
+  "pyarrow<26",
   "filelock>=4.2.4",
   "setuptools>=84.1.0",
   "virtualenv>=21.14.9",
