@@ -133,6 +133,24 @@ def test_declared_pydantic_versions_require_the_runtime_validator_api(profile: s
     assert requirement.specifier.contains(version("pydantic"))
 
 
+@pytest.mark.parametrize(
+    ("dependency", "incompatible"),
+    [("typer", "0.26.0"), ("arviz", "1.0.0"), ("matplotlib", "3.11.0")],
+)
+def test_tool_profiles_preserve_runtime_apis(dependency: str, incompatible: str) -> None:
+    project = tomllib.loads((_repo_root() / "pyproject.toml").read_text())["project"]
+    declarations = [
+        req
+        for requirements in project["optional-dependencies"].values()
+        for req in map(Requirement, requirements)
+        if req.name == dependency
+    ]
+    assert declarations
+    for req in declarations:
+        assert version(dependency) in req.specifier
+        assert incompatible not in req.specifier
+
+
 def _copy_build_source(repo_root: Path, destination: Path) -> None:
     """Copy only Git-accepted files so ignored build residue cannot enter a wheel."""
 
